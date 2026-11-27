@@ -1,4 +1,4 @@
-# 📁 Python File Organiser
+# Python File Organiser
 
 A lightweight Python script that automatically sorts files from a folder into categorized subfolders based on file extensions. Perfect for keeping messy directories organized with a single command.
 
